@@ -22,10 +22,10 @@ Open the download page and get the latest installer:
 
 ➡️ **[Trunkbase-Setup-x64.exe](https://github.com/Ginamus/Trunkbase-releases/releases/latest/download/Trunkbase-Setup-x64.exe)**
 
-The file is around 718 MB — it bundles the whole document engine *and* the
+The file is around 720 MB — it bundles the whole document engine *and* the
 document-analysis models, so there's nothing else to install and nothing to
 download when you open your first PDF. Each release page also carries the exact
-same bytes under a version-stamped filename (e.g. `Trunkbase_0.3.3_x64-setup.exe`),
+same bytes under a version-stamped filename (e.g. `Trunkbase_0.4.0_x64-setup.exe`),
 if you'd rather download that one for the record — either file installs the
 same app.
 

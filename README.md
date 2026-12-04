@@ -26,7 +26,7 @@ asset on the release page — see below). You can also browse
 specific version or read the notes.
 
 > Each release page also carries a version-stamped copy of the same installer
-> (e.g. `Trunkbase_0.3.3_x64-setup.exe`), if you'd rather download a
+> (e.g. `Trunkbase_0.4.0_x64-setup.exe`), if you'd rather download a
 > specific, unambiguously-versioned file for the record.
 
 > **macOS:** coming later. This release is Windows-only.
@@ -49,7 +49,7 @@ specific version or read the notes.
 
 1. Download the installer using the button above.
 2. Double-click the downloaded **`Trunkbase-Setup-x64.exe`** (or the
-   version-stamped `Trunkbase_0.3.3_x64-setup.exe`, if that's the one you
+   version-stamped `Trunkbase_0.4.0_x64-setup.exe`, if that's the one you
    grabbed — they're the same file).
 3. **You will see a blue "Windows protected your PC" screen.** This is expected —
    see the note just below on why. Click **More info**, then **Run anyway**.
